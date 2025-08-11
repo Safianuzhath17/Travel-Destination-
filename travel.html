@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wanderlust - Explore Dubai, UAE</title>
+    <!-- Use Tailwind CSS for a modern, responsive design -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Use Font Awesome for a wide range of professional icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" xintegrity="sha512-iecdLp/Xq1A3q2iB4C02F+8QJ95wB2eH3t/eM7q5uJ62eXq6z7tq/4jI4f75f92c+JvK45eNfP3+D5uL7WfA==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <!-- Use Google Fonts for a clean, professional typeface -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <style>
+        /* Custom styles for gradients and animations */
+        :root {
+            --hero-gradient-start: rgba(59, 130, 246, 0.7); /* Tailwind blue-500 with opacity */
+            --hero-gradient-end: rgba(165, 243, 252, 0.7); /* Tailwind cyan-200 with opacity */
+            --primary-gradient: linear-gradient(to right, #60a5fa, #3b82f6); /* Tailwind blue-400 to blue-500 */
+        }
+        body {
+            font-family: 'Poppins', sans-serif;
+            scroll-behavior: smooth;
+        }
+        .hero-section {
+            background-image: linear-gradient(to bottom, var(--hero-gradient-start), var(--hero-gradient-end)), url('https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTUI_k1pApsGHrydbn6uB_0UUq2mIRSIfL9aA&s');
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+            color: #fff;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+        }
+        .cta-button {
+            background-image: var(--primary-gradient);
+            transition: transform 0.3s ease-in-out, box-shadow 0.3s ease-in-out;
+        }
+        .cta-button:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 20px rgba(59, 130, 246, 0.4);
+        }
+        .card {
+            transition: transform 0.3s ease-in-out, box-shadow 0.3s ease-in-out;
+            background-image: linear-gradient(to bottom, #ffffff, #f3f4f6);
+        }
+        .card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 15px 30px rgba(0, 0, 0, 0.1);
+        }
+        .info-card {
+            background-image: var(--primary-gradient);
+            color: #fff;
+            padding: 2rem;
+            border-radius: 1rem;
+            box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+        }
+        .contact-form {
+            background-image: linear-gradient(135deg, #f0f9ff, #e0f2fe);
+        }
+        .footer-gradient {
+            background-image: linear-gradient(to right, #0a0a0a, #1f2937);
+        }
+        /* Fade-in animation for sections */
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        .fade-in-section {
+            animation: fadeIn 1s ease-out forwards;
+        }
+    </style>
+</head>
+<body class="bg-gray-50 text-gray-800">
+
+    <!-- Header and Hero Section -->
+    <header class="hero-section min-h-screen flex flex-col justify-center items-center text-center p-4">
+        <nav class="absolute top-0 left-0 right-0 p-6 flex justify-between items-center bg-transparent">
+            <a href="#" class="text-3xl font-bold tracking-widest uppercase text-white drop-shadow-lg">Wanderlust</a>
+            <div class="hidden md:flex space-x-8 text-lg">
+                <a href="#about" class="hover:text-yellow-400 transition-colors duration-300">About</a>
+                <a href="#info" class="hover:text-yellow-400 transition-colors duration-300">Info</a>
+                <a href="#gallery" class="hover:text-yellow-400 transition-colors duration-300">Gallery</a>
+                <a href="#contact" class="hover:text-yellow-400 transition-colors duration-300">Contact</a>
+            </div>
+            <button class="md:hidden text-3xl text-white">
+                <i class="fa fa-bars"></i>
+            </button>
+        </nav>
+
+        <div class="mt-20">
+            <h1 class="text-5xl md:text-7xl font-bold mb-4 tracking-tight leading-tight">
+                Dubai, UAE
+            </h1>
+            <h2 class="text-3xl md:text-5xl font-semibold mb-4">
+                Burj Khalifa
+            </h2>
+            <p class="text-lg md:text-xl max-w-2xl mx-auto mb-8">
+                Soar to new heights at the iconic Burj Khalifa – the tallest building in the world!
+            </p>
+            <a href="#info" class="cta-button inline-block text-white font-bold py-4 px-12 rounded-full text-lg shadow-lg">
+                Learn More
+            </a>
+        </div>
+    </header>
+
+    <main class="container mx-auto px-6 py-12">
+
+        <!-- About Section -->
+        <section id="about" class="my-20 fade-in-section">
+            <h2 class="text-4xl md:text-5xl font-bold text-center mb-12">About this Destination</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-10">
+                <!-- Area Type Card -->
+                <div class="card bg-white rounded-xl shadow-lg p-6 text-center transform hover:scale-105">
+                    <i class="fa fa-city text-5xl text-blue-500 mb-4"></i>
+                    <h3 class="text-2xl font-bold mb-2">Area Type</h3>
+                    <p class="text-gray-600">
+                        <br>Urban – It's in the heart of a major metropolitan city.</br>
+                        <br>Commercial – Surrounded by businesses, luxury hotels, and offices.</br>
+                        <br>Tourist-centric – A major attraction, drawing millions of visitors each year.</br>
+                        <br>Mixed-use – The tower itself includes residential apartments, corporate suites, and the Armani Hotel.</br>
+                    </p>
+                </div>
+
+                <!-- Timings Card -->
+                <div class="card bg-white rounded-xl shadow-lg p-6 text-center transform hover:scale-105">
+                    <i class="fa fa-clock text-5xl text-green-500 mb-4"></i>
+                    <h3 class="text-2xl font-bold mb-2">Daily Timings</h3>
+                    <p class="text-gray-600">
+                        <B>At The Top (Levels 124 & 125)</B>
+<br>Open daily, year-round.<br>
+<br>Weekdays (Sunday–Thursday): 10:00 AM to midnight, with last entry at 11:00 PM.</br> 
+<br>Weekends (Friday–Saturday): 8:00 AM to midnight, with last entry at 11:00 PM.</br>
+<br><B>At The Top SKY (Level 148)</B></br>
+<br>Prime hours: 12:00 PM to 8:00 PM.</br>
+<br>Non-prime hours: 9:00–11:00 AM, and from 9:00 PM until closing, with final entry at 10:00 PM.</br>
+                    </p>
+                </div>
+
+                <!-- Best Time to Visit Card -->
+                <div class="card bg-white rounded-xl shadow-lg p-6 text-center transform hover:scale-105">
+                    <i class="fa fa-calendar-alt text-5xl text-yellow-500 mb-4"></i>
+                    <h3 class="text-2xl font-bold mb-2">Best Time to Visit</h3>
+                    <p class="text-gray-600">
+                        <br><B>Prime-time for At The Top:</B></br><br> 4:00 PM to 6:00 PM (great for sunset views)</br>
+<br><B>QUIET hours:</B></br><br> Early mornings or late evenings—especially before closing—offer fewer crowds and easier access.</br>
+                    </p>
+                </div>
+            </div>
+        </section>
+        
+        <!-- Cost Section -->
+        <section id="info" class="my-20 fade-in-section">
+            <h2 class="text-4xl md:text-5xl font-bold text-center mb-12">Cost & Planning</h2>
+            <div class="info-card max-w-4xl mx-auto rounded-xl">
+                <div class="flex flex-col md:flex-row items-center space-y-8 md:space-y-0 md:space-x-8">
+                    <div class="md:w-1/2 text-center md:text-left">
+                        <i class="fa fa-coins text-6xl mb-4 text-white"></i>
+                        <h3 class="text-3xl font-bold mb-2">Estimated Costs</h3>
+                        <p class="text-lg">
+                            A one-week trip can range between AED 3,700 (~$1,000) to AED 9,300+ (~$2,500), depending on travel style.
+                            This includes flights, accommodation, food, and activities.
+                        </p>
+                    </div>
+                    <div class="md:w-1/2 flex justify-center md:justify-end">
+                        <div class="w-full bg-white bg-opacity-20 backdrop-filter backdrop-blur-sm rounded-lg p-6 text-white text-left">
+                            <h4 class="text-2xl font-semibold mb-4">Cost Breakdown (per person, 7 days)</h4>
+                            <ul class="space-y-2 text-lg">
+                                <li><i class="fa fa-plane text-xl mr-2"></i> Flights: ~AED1,070 - AED2,140*</li>
+                                <li><i class="fa fa-hotel text-xl mr-2"></i> Accommodation: <br>Budget: ~AED 120–525/night</br><br>Mid-range: ~AED 350– AED1,050/night</br></li>
+                                <li><i class="fa fa-utensils text-xl mr-2"></i> Food & Dining: <br>Budget: ~AED 90– AED260/day</br>
+
+<br>Mid-range: ~AED 260–850/day</br></li>
+                                <li><i class="fa fa-ticket-alt text-xl mr-2"></i> Activities: Desert safaris, aquarium visits, etc., can vary between ~AED 95– AED235 per activity. </li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Gallery Section -->
+        <section id="gallery" class="my-20 fade-in-section">
+            <h2 class="text-4xl md:text-5xl font-bold text-center mb-12">Photo Gallery</h2>
+            <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-4">
+                <img src="https://media.licdn.com/dms/image/v2/D5610AQEkojlFxeuYww/image-shrink_800/image-shrink_800/0/1701231783305?e=2147483647&v=beta&t=EG_kfHzmPVpTWHU-xz31yJArh7wdllTY9rd8SEw4H1I" width="150" height="150" alt="Gallery Image 1" class="w-full h-auto rounded-lg shadow-md hover:scale-105 transition-transform">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT86LTUv9seK6wZjTpWHc1dc_G1vRoJf45k7w&s" style="width=100% height=150%" alt="Gallery Image 2" class="w-full h-auto rounded-lg shadow-md hover:scale-105 transition-transform">
+                <img src="https://www.spotblue.com/app/uploads/2023/08/why-is-Dubai-famous-for-tourism-1.jpg" alt="Gallery Image 3" class="w-full h-auto rounded-lg shadow-md hover:scale-105 transition-transform">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQz6X0s7ydkQPmeHia4MWhAqLp1QwprsRptxw&s" alt="Gallery Image 4" class="w-full h-auto rounded-lg shadow-md hover:scale-105 transition-transform">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQSOqBARyjNC-OC59RgHMq2TlAenTQDqHNYLQ&s" alt="Gallery Image 5" class="w-full h-auto rounded-lg shadow-md hover:scale-105 transition-transform">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQjUt8szqzHY3W3Ir6Qh3yQ_HDd7cNsRLV5fg&s" alt="Gallery Image 6" class="w-full h-auto rounded-lg shadow-md hover:scale-105 transition-transform">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSU8UkxqowRJlpcVWC97anFxJeQ8_02nHDA5Q&s" alt="Gallery Image 7" class="w-full h-auto rounded-lg shadow-md hover:scale-105 transition-transform">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQKPBY3u1pTEUkcXb19aGm65W0l9eSMq6UOzA&s" alt="Gallery Image 8" class="w-full h-auto rounded-lg shadow-md hover:scale-105 transition-transform">
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="my-20 p-8 rounded-xl shadow-2xl contact-form fade-in-section">
+            <h2 class="text-4xl md:text-5xl font-bold text-center mb-4">Get in Touch</h2>
+            <p class="text-center text-gray-600 mb-8 max-w-xl mx-auto">
+                Have questions or ready to book your next trip? Fill out the form below and we'll get back to you shortly.
+            </p>
+            <form action="#" method="POST" class="max-w-lg mx-auto space-y-6">
+                <div>
+                    <label for="name" class="block text-gray-700 font-bold mb-2">Name</label>
+                    <div class="relative">
+                        <input type="text" id="name" name="name" required class="w-full px-4 py-3 rounded-lg border border-gray-300 focus:outline-none focus:ring-2 focus:ring-blue-500">
+                        <span class="absolute right-4 top-3 text-gray-400"><i class="fa fa-user"></i></span>
+                    </div>
+                </div>
+                <div>
+                    <label for="email" class="block text-gray-700 font-bold mb-2">Email</label>
+                    <div class="relative">
+                        <input type="email" id="email" name="email" required class="w-full px-4 py-3 rounded-lg border border-gray-300 focus:outline-none focus:ring-2 focus:ring-blue-500">
+                        <span class="absolute right-4 top-3 text-gray-400"><i class="fa fa-envelope"></i></span>
+                    </div>
+                </div>
+                <div>
+                    <label for="message" class="block text-gray-700 font-bold mb-2">Message</label>
+                    <div class="relative">
+                        <textarea id="message" name="message" rows="5" required class="w-full px-4 py-3 rounded-lg border border-gray-300 focus:outline-none focus:ring-2 focus:ring-blue-500"></textarea>
+                        <span class="absolute right-4 top-3 text-gray-400"><i class="fa fa-comment-dots"></i></span>
+                    </div>
+                </div>
+                <div class="text-center">
+                    <button type="submit" class="cta-button w-full text-white font-bold py-4 px-12 rounded-full text-lg shadow-lg hover:scale-105 transition-all">
+                        Send Message
+                    </button>
+                </div>
+            </form>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer-gradient text-white p-8 md:p-12">
+        <div class="container mx-auto flex flex-col md:flex-row justify-between items-center text-center md:text-left space-y-4 md:space-y-0">
+            <div class="text-xl font-bold uppercase tracking-widest">Wanderlust</div>
+            <div class="flex space-x-6 text-2xl">
+                <a href="#" aria-label="Facebook" class="hover:text-blue-500 transition-colors"><i class="fab fa-facebook"></i></a>
+                <a href="#" aria-label="Twitter" class="hover:text-blue-400 transition-colors"><i class="fab fa-twitter"></i></a>
+                <a href="#" aria-label="Instagram" class="hover:text-pink-500 transition-colors"><i class="fab fa-instagram"></i></a>
+                <a href="#" aria-label="Email" class="hover:text-gray-300 transition-colors"><i class="fa fa-envelope"></i></a>
+            </div>
+            <p>&copy; 2023 Wanderlust. All rights reserved.</p>
+        </div>
+    </footer>
+
+</body>
+</html>
+
